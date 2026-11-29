@@ -1,1 +1,3 @@
-Hello Git! THis is the first line.
+Hello Git!
+My first line!
+My 2nd line!
