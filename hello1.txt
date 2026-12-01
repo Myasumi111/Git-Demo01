@@ -4,3 +4,4 @@ My 2nd line!
 Third line!
 4th line added from the local repo.
 5th line added from the remote.
+6th line added from the remote.
