@@ -1,6 +1,6 @@
 Hello Git!
 My first line!
 My 2nd line!
-Third line.
+Third line!
 4th line added from the local repo.
 5th line added from the remote.
