@@ -2,3 +2,4 @@ Hello Git!
 My first line!
 My 2nd line!
 Third line.
+4th line added from local repo.
